@@ -38,30 +38,29 @@ I take full ownership — from database design and API architecture to third-par
 
 ![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ---
 
-## 🚀 Featured Work
+## 💼 Professional Experience
 
-### Event Management ERP → SaaS Platform
-> Sole Backend Engineer · Saudi Market · Production System
+9 years building and owning production backend systems across **Event Management, ERP, SaaS, Payroll, and Payment** domains — including government identity integrations and full ERP → SaaS migrations.
 
-Led the full backend development of an Event Management ERP system, then re-architected it into a multi-tenant SaaS platform.
+---
 
-**Key achievements:**
-- 🔐 Integrated **Nafaz** — Saudi National Identity SSO (rare market expertise)
-- 💳 Built a **custom billing engine** from scratch supporting 3 models: subscriptions, per-event, and sub-account billing
-- ⚡ Performed deep **performance optimization** across queries, reports, and API responses
-- 💰 Designed a **payroll engine** with minute-level attendance precision
-- 🏗 Led **ERP → SaaS migration** including multi-tenant account hierarchy design
-- 🔑 Implemented **Role-Based Access Control** across all system modules
+## 🚀 Open Source
+
+---
+
+### 🔧 Laravel API Boilerplate *(coming soon)*
+> Production-ready Laravel API starter with RBAC, Docker, Redis, versioning & more.
 
 ---
 
 ## 💡 What I Bring
 
 ```
-✔ Full backend ownership — from architecture to deployment
+✔ Full backend ownership — architecture to deployment
 ✔ SaaS architecture & multi-tenancy design
 ✔ Complex third-party integrations (payments, identity, government APIs)
 ✔ Performance optimization for production systems
@@ -73,4 +72,3 @@ Led the full backend development of an Event Management ERP system, then re-arch
 ## 📬 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoudelboshy/)
-
