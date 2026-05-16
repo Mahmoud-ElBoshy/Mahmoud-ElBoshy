@@ -52,8 +52,8 @@ I take full ownership — from database design and API architecture to third-par
 
 ---
 
-### 🔧 Laravel API Boilerplate *(coming soon)*
-> Production-ready Laravel API starter with RBAC, Docker, Redis, versioning & more.
+### 📦 [laravel-hierarchical-billing](https://github.com/Mahmoud-ElBoshy/laravel-hierarchical-billing)
+> A Laravel package for hierarchical account billing — supporting subscription, per-event, and sub-account billing models within a single tenant.
 
 ---
 
